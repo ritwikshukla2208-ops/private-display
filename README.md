@@ -3,10 +3,10 @@
 Automatic multi-monitor screen privacy blur and real-time facial tracking for Windows laptops.
 
 ## Features
-- Automatically blurs your primary laptop display and extended monitor when you look away or step out of camera view.
-- Restores screens immediately when you look back.
-- **Interactive Angle Sliders**: Left-click and drag the **Left**, **Right**, **Up**, and **Down** slider bars (`5°–90°`) directly inside the window to tune thresholds for any desk setup; changes save automatically.
-- Default viewing range: `30°` left, `70°` right, `75°` up, `85°` down (with a one-click **Reset Defaults** button).
+- Automatically blurs your primary laptop display and extended monitor when you look away or step out of camera view, and restores screens immediately when you look back.
+- **Minimal Desktop UI**: Compact left camera view showing your face breakdown, a right-hand details card for head degrees and facial movements, and a bottom adjustment bar.
+- **Interactive Angle Sliders & Saved Settings**: Left-click and drag the **Left**, **Right**, **Up**, and **Down** slider bars (`5°–90°`), adjust blur/display options, and click **Save Settings** to store `privacy_settings.json` directly in your folder for future runs.
+- Default viewing range: `30°` left, `70°` right, `75°` up, `85°` down (with one-click **Reset Defaults**).
 - Auto-detects your built-in laptop webcam.
 
 ## Quick Start (Windows)
