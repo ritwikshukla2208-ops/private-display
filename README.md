@@ -11,13 +11,13 @@ Automatic multi-monitor screen privacy blur and real-time facial tracking for Wi
 
 ## Quick Start (Windows)
 
-### Option 1: Standalone App (`.exe`)
-Download **`PrivateDisplay.exe`** from the latest GitHub Release and double-click it to launch immediately.
+### Option 1: Full Windows Setup Installer (Recommended)
+1. Download **`PrivateDisplaySetup.exe`** from the latest GitHub Release.
+2. Double-click **`PrivateDisplaySetup.exe`**, pick your install folder (`C:` Recommended, `C:\Program Files`, `D:\`, or any custom folder), and click **Install**.
+3. Setup installs the app, legal notices (`LICENSE.txt`, `EULA.txt`, `THIRD_PARTY_NOTICES.txt`), **`Uninstall.exe`** inside the install folder (and Windows Installed Apps), and creates a **Private Display** shortcut on your Desktop.
 
-### Option 2: Smart Auto-Setup Launcher (`.bat`)
-1. Download or clone this repository.
-2. Double-click **`Start_Privacy_System.bat`**.
-3. It checks your system for required components (Visual C++ Redistributable, Python 3.11 runtime/packages, AI model, and camera), asks your permission (`Y/N`) before downloading anything missing, and launches automatically once ready.
+### Option 2: Standalone App or Smart `.bat` Launcher
+- Download **`PrivateDisplay.exe`** directly from Releases to run without installing, **or** clone this repository and double-click **`Start_Privacy_System.bat`** (checks requirements, asks permission `Y/N`, downloads missing pieces, and launches automatically).
 
 ## Controls
 - `P` — Pause / resume privacy blur

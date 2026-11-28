@@ -1,0 +1,27 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+Private Display incorporates or depends upon the following third-party open-source software components:
+
+1. Google MediaPipe & Face Landmarker Model
+   License: Apache License, Version 2.0
+   https://github.com/google-ai-edge/mediapipe
+
+2. OpenCV (opencv-python)
+   License: Apache License, Version 2.0
+   https://github.com/opencv/opencv-python
+
+3. NumPy
+   License: BSD 3-Clause License
+   https://numpy.org/
+
+4. Pillow (PIL Fork)
+   License: Historical Permission Notice and Disclaimer (HPND) / MIT-CMU
+   https://python-pillow.org/
+
+5. Python 3.11 Runtime
+   License: Python Software Foundation License Version 2
+   https://www.python.org/
+
+6. PyInstaller
+   License: GNU General Public License v2.0 with PyInstaller Bootloader Exception
+   https://pyinstaller.org/

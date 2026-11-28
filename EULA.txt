@@ -1,0 +1,13 @@
+PRIVATE DISPLAY - END-USER LICENSE AGREEMENT & PRIVACY NOTICE
+
+1. LOCAL PROCESSING & ZERO DATA COLLECTION
+Private Display processes webcam frames, facial landmarks, and head orientation angles exclusively on your local computer in volatile memory (RAM). No images, video streams, facial geometry, or biometric identifiers are recorded to disk or transmitted over the internet. Configuration preferences (threshold angles, blur level, and display options) are stored locally in privacy_settings.json inside your application folder.
+
+2. LICENSE GRANT
+Subject to the MIT License in LICENSE.txt and applicable third-party licenses in THIRD_PARTY_NOTICES.txt, you are granted a non-exclusive, royalty-free right to install, run, and distribute Private Display for personal or internal business use.
+
+3. SCREEN PRIVACY & SECURITY LIMITATIONS
+Private Display is a visual shoulder-surfing deterrent and convenience utility. It is not a substitute for operating system lock screens, full-disk encryption, or physical access controls. Always lock your workstation (Win+L) when leaving sensitive systems unattended.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
