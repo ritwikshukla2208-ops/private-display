@@ -5,7 +5,8 @@ Automatic multi-monitor screen privacy blur and real-time facial tracking for Wi
 ## Features
 - Automatically blurs your primary laptop display and extended monitor when you look away or step out of camera view.
 - Restores screens immediately when you look back.
-- Default viewing range: `30°` left, `70°` right, `75°` up, `85°` down.
+- **Interactive Angle Sliders**: Left-click and drag the **Left**, **Right**, **Up**, and **Down** slider bars (`5°–90°`) directly inside the window to tune thresholds for any desk setup; changes save automatically.
+- Default viewing range: `30°` left, `70°` right, `75°` up, `85°` down (with a one-click **Reset Defaults** button).
 - Auto-detects your built-in laptop webcam.
 
 ## Quick Start (Windows)
